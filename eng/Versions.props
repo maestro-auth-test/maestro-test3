@@ -6,5 +6,7 @@
   <PropertyGroup>
     <A157af89a4PackageVersion>1.1.0</A157af89a4PackageVersion>
     <A257af89a4PackageVersion>1.1.0</A257af89a4PackageVersion>
+    <B157af89a4PackageVersion>2.1.0</B157af89a4PackageVersion>
+    <B257af89a4PackageVersion>2.1.0</B257af89a4PackageVersion>
   </PropertyGroup>
 </Project>
