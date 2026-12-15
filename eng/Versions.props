@@ -2,4 +2,11 @@
 <Project>
   <PropertyGroup>
   </PropertyGroup>
+  <!--Package versions-->
+  <PropertyGroup>
+    <Foo6f8b9fddPackageVersion>1.1.0</Foo6f8b9fddPackageVersion>
+    <Bar6f8b9fddPackageVersion>2.1.0</Bar6f8b9fddPackageVersion>
+    <Fzz6f8b9fddPackageVersion>1.1.0</Fzz6f8b9fddPackageVersion>
+    <ASD6f8b9fddPackageVersion>1.1.1</ASD6f8b9fddPackageVersion>
+  </PropertyGroup>
 </Project>
